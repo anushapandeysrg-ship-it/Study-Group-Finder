@@ -26,7 +26,7 @@ def fix_types(row):
 DB_CONFIG = {
     "host":     os.getenv("DB_HOST",     "localhost"),
     "user":     os.getenv("DB_USER",     "root"),
-    "password": os.getenv("DB_PASSWORD", "root"),
+    "password": os.getenv("DB_PASSWORD", "root123"),
     "database": os.getenv("DB_NAME",     "study_group_finder"),
 }
 
